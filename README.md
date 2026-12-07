@@ -40,9 +40,12 @@
 ### ●	Select the options of process of pre-processing in the sequence in which they are shown.
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
+<img width="772" height="697" alt="Screenshot 2026-12-08 000109" src="https://github.com/user-attachments/assets/662241ff-8356-4a42-99e7-e4e36d967070" />
+
+
 ## OUTPUT:
 
-![Uploading Screenshot 2026-12-08 000109.png…]()
+<img width="1600" height="779" alt="WhatsApp Image 2026-12-08 at 12 10 14 AM (4)" src="https://github.com/user-attachments/assets/be789ade-392c-451c-8c7a-a9521aed8711" />
 
 
 ### Name:Sanjai.K
